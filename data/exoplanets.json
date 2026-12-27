@@ -1,13 +1,22 @@
 {
   "schema_version": 1,
   "stats": {
-    "last_updated_utc": "2026-12-27T07:04:11Z",
+    "last_updated_utc": "2026-12-27T09:40:43Z",
     "latest_sector": 109,
-    "total_raw_stars_scanned": 166,
+    "total_raw_stars_scanned": 169,
     "sector_progress": {
-      "109": { "scanned": 93, "total": 11062 },
-      "108": { "scanned": 50, "total": 10798 },
-      "96": { "scanned": 23, "total": 12994 }
+      "109": {
+        "scanned": 93,
+        "total": 11062
+      },
+      "108": {
+        "scanned": 53,
+        "total": 10798
+      },
+      "96": {
+        "scanned": 23,
+        "total": 12994
+      }
     },
     "census_unconfirmed_scored": 7011,
     "model": "nasa-exoplanet-classifier:1.0.0",
